@@ -1,0 +1,7 @@
+git init
+git add .
+git commit -m "message"
+git remote add origin repoURL
+git branch -M main
+git pull origin main --rebase 
+git push -u origin main   
